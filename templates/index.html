@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartSpend AI</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>SmartSpend AI</h1>
+    <p>AI-powered financial intelligence for smarter decisions</p>
+</header>
+
+<main class="container">
+
+    <!-- FINANCIAL HEALTH SCORE -->
+    <section class="health">
+        <h2>Financial Health Score</h2>
+        <div id="healthScore" class="score">--</div>
+        <p id="healthText">Calculating your financial stability...</p>
+    </section>
+
+    <!-- ACTION CARDS -->
+    <section class="grid">
+        <div class="card">
+            <h3> Monthly Advisor</h3>
+            <button onclick="getAdvisor()">Analyze</button>
+            <p id="advisorOut"></p>
+        </div>
+
+        <div class="card">
+            <h3> Spending Analytics</h3>
+            <button onclick="getAnalytics()">View</button>
+            <p id="analyticsOut"></p>
+        </div>
+
+        <div class="card">
+            <h3> Goal Intelligence</h3>
+            <button onclick="getGoal()">Check</button>
+            <p id="goalOut"></p>
+        </div>
+
+        <div class="card">
+            <h3> ML Forecast</h3>
+            <button onclick="getPrediction()">Predict</button>
+            <p id="mlOut"></p>
+        </div>
+    </section>
+
+    <!-- CHART -->
+    <section class="chart">
+        <h2>Spending Distribution</h2>
+        <canvas id="spendChart"></canvas>
+    </section>
+
+    <!-- AI INSIGHTS -->
+    <section class="insights">
+        <h2>AI Insights</h2>
+        <ul id="insightList"></ul>
+    </section>
+
+</main>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>
